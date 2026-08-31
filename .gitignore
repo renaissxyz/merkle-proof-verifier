@@ -1,0 +1,4 @@
+node_modules/
+
+# Your downloaded proof file - keep it out of version control
+gacha-merkle-proof.json
